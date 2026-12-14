@@ -10,10 +10,10 @@ Aplikasi inventaris dan pemrosesan pesanan e-commerce berbasis Python 3.12 untuk
 
 capstone_project/
 ├── models/
-    ├── __init__.py
-    ├── base.py
-    ├── domain.py
-    └── services.py
+│   ├── __init__.py
+│   ├── base.py
+│   ├── domain.py
+│   └── services.py
 ├── exceptions/
 │   ├── __init__.py
 │   └── custom_exceptions.py
@@ -23,3 +23,11 @@ capstone_project/
 ├── data/
 │   └── app_data.json
 └── main.py
+
+
+```
+
+## Video Demo
+
+* Tempat video demo: 
+
