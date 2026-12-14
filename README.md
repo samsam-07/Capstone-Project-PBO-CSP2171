@@ -29,5 +29,5 @@ capstone_project/
 
 ## Video Demo
 
-* Tempat video demo: "https://drive.google.com/file/d/1wthegot33Nodh2-xorgWXOiCPz-ec1Qc/view?usp=sharing"
+* Tempat video demo: "https://youtu.be/72Z_6eTA3KM"
 
